@@ -1,0 +1,33 @@
+*{
+  padding: 0px;
+  margin: 0px;
+}
+
+body{
+  background-color: black;
+  color: #fff;
+}
+
+.cardName{
+  font-family: "century gothic";
+  background-color: yellow;
+  color: hotpink;
+}
+
+.Gian{
+  font-family: "century gothic";
+  background-color:hotpink;
+  color: yellow; 
+}
+
+#navbar {
+  font-family: "century gothic";
+  background-color:skyblue;
+  color: yellow; 
+}
+
+#footer {
+   font-family: "century gothic";
+   background-color: coral;
+   color: yellow;
+}
